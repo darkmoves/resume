@@ -115,3 +115,16 @@ ul.skills li {
 .interests {
   font-size: 17px;
 }
+
+/* Keep each job's heading together with its bullets when printing */
+@media print {
+  .row:has(> .name) {
+    break-inside: avoid;
+    break-after: avoid;
+  }
+
+  .descriptions {
+    break-before: avoid;
+    break-inside: avoid;
+  }
+}
