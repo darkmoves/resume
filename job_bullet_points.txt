@@ -1,3 +1,15 @@
+Qonto
+Senior Software Engineer
+Nov 2024 - Sep 2026
+
+- Designed and built a new Go microservice from an empty repo to automate court-ordered company liquidations, replacing a manual process spread across 5+ tools with a single guided workflow and cutting median case processing time by 74% (from ~15 min to 4.2 min)
+- Built an AI document-extraction pipeline on AWS Bedrock (Claude) that reads court notices and drafts liquidator emails, with a backtest harness that checks every prompt change for accuracy; removed 2–3 min of manual reading and writing from each case
+- Led a cross-team migration from free-text customer service notes to structured tags across 5 Ruby on Rails services connected by Kafka, converting ~15 operator segments and giving operations teams a tag vocabulary they manage without engineering help
+- Improved international message delivery in a Ruby on Rails messaging service by sending WhatsApp messages to countries the SMS provider doesn't support, with per-country routing and message validation before sending
+- Used AI tools (Claude Code) to plan and write code across Go, Ruby on Rails, Terraform, and Kubernetes, merging 200+ PRs across 16 repositories in my final year; wrote the AI code-review guidelines and workflows used in 3 team repositories
+
+
+
 Tourlane
 Senior Software Engineer
 Oct 2019 - Dec 2023
