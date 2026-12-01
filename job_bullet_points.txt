@@ -1,18 +1,18 @@
 Qonto
 Senior Software Engineer
-Nov 2024 - Sep 2026
+Nov 2024 - Sep 2026 (1 year, 11 months)
 
-- Designed and built a new Go and PostgreSQL microservice to automate court-ordered company liquidations, replacing a manual process spread across 5+ tools with a single guided workflow and cutting median case processing time by 74%
-- Built an AI document-extraction pipeline using an LLM (Claude on AWS Bedrock) to read court notices and draft liquidator emails, with an evaluation harness to check every prompt change for accuracy; removed 2–3 min of manual reading and writing from each case
-- Led a cross-team migration from free-text customer service notes to structured tags across 4 Ruby and Rails services connected by Kafka, giving operations teams a tag vocabulary they can manage without dev assistance
-- Improved international message delivery in a Rails messaging service by sending WhatsApp messages to countries the SMS provider doesn't support, with per-country routing and message validation before sending
+- Designed and built a new Go microservice to automate court-ordered company liquidations, replacing a manual process spread across 5+ tools with a single guided workflow and cutting median case processing time by 74%
+- Built an AI document-extraction pipeline using an LLM (Claude on AWS Bedrock) to read court notices and draft liquidator emails, with an evaluation harness to check every prompt change for accuracy, saving 2–3 min per case
+- Led a cross-team migration from free-text customer service notes to structured tags across 4 services connected by Kafka, giving operations teams a tag vocabulary they could manage without dev assistance
+- Improved international message delivery in a Rails messaging service by sending WhatsApp messages to countries the SMS provider doesn't support, with per-country routing and message validation
 - Used AI tools to plan and write code across Go, Rails, Terraform, and Kubernetes; wrote the AI code-review guidelines and workflows used in 3 team repositories
 
 
 
 Tourlane
 Senior Software Engineer
-Oct 2019 - Dec 2023
+Oct 2019 - Dec 2023 (4 years, 3 months)
 
 - Worked across teams and disciplines to add new functionality to heavily used APIs while maintaining current functionality and uptime; improved test coverage, documentation, and performed troubleshooting and real-time fixes
 - Led a multi-team effort to migrate complex price calculation logic from an application front-end to back-end
@@ -47,7 +47,7 @@ Jun 2018 - Jul 2018, Oct 2018 - Jan 2019 (6 months)
 
 The Gnar Company
 Software Developer
-Apr 2016 - Jan 2018 (1 year, 9 months)
+Apr 2016 - Jan 2018 (1 year, 10 months)
 
 - Built a series of APIs for the LevelUp Rails app to make new food providers available to customers via their mobile app
 - Added new features to the Qeepsake Rails app as the sole project engineer, including photo upload, and tiered feature access
@@ -57,7 +57,7 @@ Apr 2016 - Jan 2018 (1 year, 9 months)
 
 MeYou Health
 Software Developer
-Mar 2014 - Jan 2016 (1 year, 10 months)
+Mar 2014 - Jan 2016 (1 year, 11 months)
 
 - Coded as part of a development team for Walkadoo and Well-Being Tracker in an Agile environment with weekly deliverables
 - Built an internal dashboard to display user metrics for five products, driving metric-based development; utilized product APIs to gather data and display them via a dynamic front end view
@@ -75,6 +75,6 @@ Oct 2007 - Jun 2012 (4 years, 9 months)
 
 General Electric Energy
 Gas Turbine Controls Engineer / Classroom Trainer
-Oct 2001 - Oct 2006 (5 years)
+Oct 2001 - Oct 2006 (5 years, 1 month)
 
 - Managed crews of laborers and specialists on $10MM+ energy projects in 7 different countries; acted as liaison to work cooperatively with GE customers to resolve issues
