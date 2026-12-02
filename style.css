@@ -1,3 +1,8 @@
+body {
+  font-family: "Lato", "Helvetica Neue", Arial, sans-serif;
+  color: #222;
+}
+
 .bold {
   font-weight: bold;
 }
@@ -14,19 +19,34 @@
   float: right;
 }
 
-.contact-item {
-  float: left;
-  margin-top: 15px;
-  width: 225px;
+.contact {
+  font-size: 16px;
+  margin: 0 0 16px;
+  color: #444;
+}
+
+.contact a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact .sep {
+  margin: 0 10px;
+  color: #999;
 }
 
 .descriptions {
   padding-left: 20px;
-  list-style: circle;
+  list-style: disc;
 }
 
 .header {
-  font-family: "Arial", monospace;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 28px 0 6px;
+  letter-spacing: 0.5px;
 }
 
 .light {
@@ -37,11 +57,11 @@
 }
 
 .page {
-  width: 900px;
+  width: 940px;
   min-height: 29.7cm;
   margin: 5px auto;
   background: white;
-  padding: 0px 50px;
+  padding: 0px 30px;
 }
 
 .row:after {
@@ -54,11 +74,12 @@
 }
 
 .section {
-  border-bottom: 1px solid #333333;
+  border-bottom: 1px solid #d0d0d0;
 }
 
 .section-content {
-  width: 95%;
+  box-sizing: border-box;
+  width: 100%;
   line-height: 22px;
   margin: 5px 0 5px;
   padding: 0px 10px;
@@ -101,7 +122,8 @@ ul.skills li {
 }
 
 .name {
-  font-size: 17px;
+  font-size: 18px;
+  margin-top: 4px;
 }
 
 .position {
@@ -110,6 +132,11 @@ ul.skills li {
 
 .timeline {
   font-size: 17px;
+}
+
+.row:has(> .name) .position,
+.row:has(> .name) .timeline {
+  color: #555;
 }
 
 .interests {
