@@ -14,16 +14,16 @@ Tourlane
 Senior Software Engineer
 Oct 2019 - Dec 2023 (4 years, 3 months)
 
-- Worked across teams and disciplines to add new functionality to heavily used APIs while maintaining current functionality and uptime; improved test coverage, documentation, and performed troubleshooting and real-time fixes
-- Led a multi-team effort to migrate complex price calculation logic from an application front-end to back-end
+- Led a multi-team migration of price calculation logic from the front end to the back end, running both versions in parallel and comparing results daily in AWS CloudWatch to launch with zero pricing discrepancies
   - Moved price calculation logic from FE to BE in real time, ensuring consistency between both calculations.
   - Used AWS Cloudwatch to gather data on all calculations made in the previous day to find and analyze differences between the two calculations.
-- Designed and built a data pipeline with Salesforce and a third-party iOS developer, allowing data for 40k+ existing trips to be accurately displayed in the Tourlane iOS app
+- Designed and built a data pipeline syncing trip data from Salesforce to a partner's iOS app, backfilling 40k existing trips so they could be accurately displayed in the app
   - Incorporate sync to Lambus in order to make trip data available in an iOS app.
   - Retroactively applied to existing trips as well as new ones.
-- Optimized fetching of content when modifying trip data, reducing API response time by up to 80%
+- Cut API response time by up to 80% when updating trips by moving third-party content syncs into Sidekiq jobs
   - Decouple TripViz sync and Wetu Sync when possible. Perform Wetu Sync in Sidekiq job, when no new content is needed.
   - Separate non-content calls from the service (SF Opp Owner update, viz builder)
+- Maintained uptime for heavily used APIs while adding new functionality, handling production troubleshooting and fixes
 
 
 
@@ -31,17 +31,17 @@ Movinga
 Senior Software Engineer
 Feb 2019 - Jul 2019 (6 months)
 
-- Coded as part of a team building Movinga Rails apps, internal tools and APIs to improve the moving experience for customers; delivered new features while improving existing functionality, expanding test coverage, and documenting best practices
-- Integrated comprehensive logic into an API to handle customer payments and update data for upcoming moves
+- Built pricing logic for Movinga, an online moving company, calculating move prices from multiple factors and updating moves based on customer payment status
+- Mentored newer Rails developers on my team and across other teams
 
 
 
 The Gnar Company
 Freelance Software Developer
-Jun 2018 - Jul 2018, Oct 2018 - Jan 2019 (6 months)
+Jun 2018 - Jan 2019 (8 months)
 
-- Created a system to track surgical tool deliveries to hospitals for TORq by adding functionality to Rails APIs and ReactJS apps
-- Built interactive, business ROI calculators for the Hobson & Co Rails application, while also upgrading Rails and improving tests
+- Built a system for Torq to track surgical tool deliveries to hospitals, extending its Rails APIs and React apps
+- Built interactive ROI calculators for a B2B sales consultancy, while upgrading its Rails app and improving test coverage
 
 
 
@@ -49,9 +49,8 @@ The Gnar Company
 Software Developer
 Apr 2016 - Jan 2018 (1 year, 10 months)
 
-- Built a series of APIs for the LevelUp Rails app to make new food providers available to customers via their mobile app
-- Added new features to the Qeepsake Rails app as the sole project engineer, including photo upload, and tiered feature access
-- Coded and attended meetings remotely over the course of 6 months while traveling across Europe, Africa, and South America
+- Built Rails APIs for LevelUp, a mobile restaurant ordering app, making new food providers available to users
+- Built photo uploads and subscription tiers as the sole engineer on Qeepsake, a family journaling Rails app
 
 
 
@@ -59,8 +58,8 @@ MeYou Health
 Software Developer
 Mar 2014 - Jan 2016 (1 year, 11 months)
 
-- Coded as part of a development team for Walkadoo and Well-Being Tracker in an Agile environment with weekly deliverables
-- Built an internal dashboard to display user metrics for five products, driving metric-based development; utilized product APIs to gather data and display them via a dynamic front end view
+- Co-developed team competitions for Walkadoo, a Ruby on Rails walking app, letting users form teams and set their own walking goals
+- Built an internal dashboard tracking user metrics across 5 products by pulling data from each product's API, helping teams make data-driven product decisions
 
 
 
@@ -68,13 +67,14 @@ Harmonix Music Systems
 QA Lead
 Oct 2007 - Jun 2012 (4 years, 9 months)
 
-- Integrated Agile methodology with the QA process for Dance Central 2 by training testers and embedding them on feature teams, resulting in increased codebase knowledge and 25% more bugs found than the previous project
-- Managed a Rock Band QA team as it grew from 5 to 10 testers; created processes resulting in a 400% increase in testing capacity
+- Embedded QA testers on Agile feature teams for Dance Central 2 and trained them on the new process, finding 25% more bugs than on the previous project
+- Managed the Rock Band QA team as it doubled from 5 to 10 testers, creating processes that quadrupled testing capacity
 
 
 
 General Electric Energy
-Gas Turbine Controls Engineer / Classroom Trainer
+Gas Turbine Controls Engineer / Technical Trainer
 Oct 2001 - Oct 2006 (5 years, 1 month)
 
-- Managed crews of laborers and specialists on $10MM+ energy projects in 7 different countries; acted as liaison to work cooperatively with GE customers to resolve issues
+- Programmed control systems for $10M+ gas turbine installations in 7 countries, coordinating between customers and crews of laborers and specialists
+- Created and taught technical courses on gas turbine control systems to GE field engineers
