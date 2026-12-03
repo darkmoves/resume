@@ -23,7 +23,6 @@ Oct 2019 - Dec 2023 (4 years, 3 months)
 - Cut API response time by up to 80% when updating trips by moving third-party content syncs into Sidekiq jobs
   - Decouple TripViz sync and Wetu Sync when possible. Perform Wetu Sync in Sidekiq job, when no new content is needed.
   - Separate non-content calls from the service (SF Opp Owner update, viz builder)
-- Maintained uptime for heavily used APIs while adding new functionality, handling production troubleshooting and fixes
 
 
 
