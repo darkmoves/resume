@@ -2,11 +2,11 @@ Qonto
 Senior Software Engineer
 Nov 2024 - Sep 2026 (1 year, 11 months)
 
-- Designed and built a new Go microservice to automate court-ordered company liquidations, replacing a manual process spread across 5+ tools with a single guided workflow and cutting median case processing time by 74%
-- Built an AI document-extraction pipeline using an LLM (Claude on AWS Bedrock) to read court notices and draft liquidator emails, with an evaluation harness to check every prompt change for accuracy, saving 2–3 min per case
-- Led a cross-team migration from free-text customer service notes to structured tags across 4 services connected by Kafka, giving operations teams a tag vocabulary they could manage without dev assistance
+- Designed and built a Go microservice to automate court-ordered company liquidations, replacing a manual 5+ tool process and cutting median case time by 74%
+- Built an LLM document-extraction pipeline (Claude on AWS Bedrock) to read court notices and draft emails, including an evaluation harness to test prompt changes, saving 2–3 min per case
+- Led a cross-team migration from free-text customer service notes to structured tags across 4 Kafka-connected services, allowing operations teams to manage tags without engineering help
 - Improved international message delivery in a Rails messaging service by sending WhatsApp messages to countries the SMS provider doesn't support, with per-country routing and message validation
-- Used AI tools to plan and write code across Go, Rails, Terraform, and Kubernetes; wrote the AI code-review guidelines and workflows used in 3 team repositories
+- Used AI tools to plan and write code in Go, Rails, and Terraform; wrote the AI code-review guidelines and workflows used in 3 team repositories
 
 
 
@@ -17,7 +17,7 @@ Oct 2019 - Dec 2023 (4 years, 3 months)
 - Led a multi-team migration of price calculation logic from the front end to the back end, running both versions in parallel and comparing results daily in AWS CloudWatch to launch with zero pricing discrepancies
   - Moved price calculation logic from FE to BE in real time, ensuring consistency between both calculations.
   - Used AWS Cloudwatch to gather data on all calculations made in the previous day to find and analyze differences between the two calculations.
-- Designed and built a data pipeline syncing trip data from Salesforce to a partner's iOS app, backfilling 40k existing trips so they could be accurately displayed in the app
+- Designed and built a data pipeline to sync trip data from Salesforce to a partner's iOS app, backfilling 40k existing trips so they could be accurately displayed in the app
   - Incorporate sync to Lambus in order to make trip data available in an iOS app.
   - Retroactively applied to existing trips as well as new ones.
 - Cut API response time by up to 80% when updating trips by moving third-party content syncs into Sidekiq jobs
@@ -31,7 +31,7 @@ Movinga
 Senior Software Engineer
 Feb 2019 - Jul 2019 (6 months)
 
-- Built pricing logic for Movinga, an online moving company, calculating move prices from multiple factors and updating moves based on customer payment status
+- Built pricing logic for a Rails moving platform, calculating quotes from multiple factors and updating bookings based on customer payment status
 - Mentored newer Rails developers on my team and across other teams
 
 
@@ -40,7 +40,7 @@ The Gnar Company
 Freelance Software Developer
 Jun 2018 - Jan 2019 (8 months)
 
-- Built a system for Torq to track surgical tool deliveries to hospitals, extending its Rails APIs and React apps
+- Built a system to track surgical tool deliveries to hospitals, including a Rails API and React app
 - Built interactive ROI calculators for a B2B sales consultancy, while upgrading its Rails app and improving test coverage
 
 
@@ -58,7 +58,7 @@ MeYou Health
 Software Developer
 Mar 2014 - Jan 2016 (1 year, 11 months)
 
-- Co-developed team competitions for Walkadoo, a Ruby on Rails walking app, letting users form teams and set their own walking goals
+- Co-developed team competitions for Walkadoo, a Ruby on Rails activity tracking app, letting users form teams and set their own walking goals
 - Built an internal dashboard tracking user metrics across 5 products by pulling data from each product's API, helping teams make data-driven product decisions
 
 
